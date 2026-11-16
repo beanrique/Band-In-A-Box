@@ -1,68 +1,112 @@
-# Prerequisites
-*.d
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# ==========================================
+# BAND IN A BOX - GITIGNORE
+# Qt Creator | C++ | QML | CMake | macOS
+# ==========================================
 
-# Precompiled Headers
-*.gch
-*.pch
+# ------------------------------------------
+# 1. Qt Creator - Local Project Settings
+# ------------------------------------------
+*.creator.user*
+*.pro.user*
+*.qbs.user*
+*.qmlproject.user*
+CMakeLists.txt.user*
+**/.qtcreator/*.user*
+*.autosave
+*.qmlls.ini
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
+# ------------------------------------------
+# 2. Build Directories
+# ------------------------------------------
 build/
 Build/
 build-*/
+cmake-build-*/
+debug/
+release/
 
-# CMake generated files
+# ------------------------------------------
+# 3. CMake Generated Files
+# ------------------------------------------
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 Makefile
 install_manifest.txt
 compile_commands.json
+CMakeUserPresets.json
 
-# Temporary files
+# ------------------------------------------
+# 4. Compiled C/C++ Files
+# ------------------------------------------
+*.d
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.gch
+*.pch
+
+# ------------------------------------------
+# 5. Qt Generated Files
+# ------------------------------------------
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+*.prl
+*.qm
+*.qmlc
+*.jsc
+*.mjsc
+*_qmlcache.qrc
+*_plugin_import.cpp
+
+# ------------------------------------------
+# 6. macOS Generated Files
+# ------------------------------------------
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+*.app/
+*.dSYM/
+
+# ------------------------------------------
+# 7. Debugging and Temporary Files
+# ------------------------------------------
+*.pdb
+*.ilk
+*.dwo
 *.tmp
 *.log
 *.bak
 *.swp
+*.orig
+*.rej
+*~
 
-# vcpkg
+# ------------------------------------------
+# 8. VS Code Local Files
+# ------------------------------------------
+.vscode/ipch/
+.vscode/.browse.VC.db*
+
+# ------------------------------------------
+# 9. Package Managers and Cache
+# ------------------------------------------
 vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
 .cache/
