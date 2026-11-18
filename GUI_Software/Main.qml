@@ -15,7 +15,6 @@ ApplicationWindow {
     color: "#101722"
 
     // Injected from main.cpp. Retain existing ChannelController support.
-    property var channelController: null
     property var appController: null
 
     property string currentPage: "home"

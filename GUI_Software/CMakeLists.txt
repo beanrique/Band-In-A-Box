@@ -33,8 +33,8 @@ qt_add_qml_module(appGUI_Software
         MixerPage.qml
 
     SOURCES
-        channelcontroller.h
-        channelcontroller.cpp
+
+
         backend/ChannelConfig.h
         backend/PresetManager.h
         backend/PresetManager.cpp
